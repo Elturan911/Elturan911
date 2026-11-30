@@ -44,6 +44,8 @@
 ## 🚀 Projects
 
 | Project | Description | Stack |
+|---|---|---|
+| [Project name](https://github.com/Elturan911/REPO) | Short description | Python |
 
 ## 📁 QA Portfolio
 
@@ -66,5 +68,4 @@
     </td>
   </tr>
 </table>
-|---|---|---|
-| [Project name](https://github.com/Elturan911/REPO) | Short description | Python |
+
