@@ -37,12 +37,12 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Elturan911&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Elturan911&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
 </p>
 
 ## 🚀 Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [Project name](https://github.com/YOUR_USERNAME/REPO) | Short description | Python |
+| [Project name](https://github.com/Elturan911/REPO) | Short description | Python |
