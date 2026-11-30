@@ -51,17 +51,17 @@
   <tr>
     <td align="center" width="260">
       <h3>✅</h3>
-      <a href="(https://app.qase.io/project/EPAM)"><img src="https://img.shields.io/badge/Чек--лист-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Чек-лист" /></a>
+      <a href="https://app.qase.io/project/EPAM"><img src="https://img.shields.io/badge/Чек--лист-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Чек-лист" /></a>
       <br /><sub>Пример чек-листа проверок</sub>
     </td>
     <td align="center" width="260">
       <h3>🧪</h3>
-      <a href="(https://app.qase.io/project/EPAM)"><img src="https://img.shields.io/badge/Тест--кейс-0F9D8A?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Тест-кейс" /></a>
+      <a href="https://app.qase.io/project/EPAM"><img src="https://img.shields.io/badge/Тест--кейс-0F9D8A?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Тест-кейс" /></a>
       <br /><sub>Шаги, данные и ожидаемый результат</sub>
     </td>
     <td align="center" width="260">
       <h3>📐</h3>
-      <a href="(https://docs.google.com/document/d/1Rp-0BEt8JmI6A8vF_dSwGEwPYQcrpFk9gc5hpmXByz0/edit?usp=sharing)"><img src="https://img.shields.io/badge/Тест--дизайн-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Техники тест-дизайна" /></a>
+      <a href="https://docs.google.com/document/d/1Rp-0BEt8JmI6A8vF_dSwGEwPYQcrpFk9gc5hpmXByz0/edit?usp=sharing"><img src="https://img.shields.io/badge/Тест--дизайн-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Техники тест-дизайна" /></a>
       <br /><sub>Документ с техниками тест-дизайна</sub>
     </td>
   </tr>
